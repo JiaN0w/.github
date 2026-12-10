@@ -1,149 +1,146 @@
-# `JIA_N0W // SYSTEM PROFILE`
-
-<div align="center">
+# JIA_N0W // OPERATOR TERMINAL
 
 ```text
-┌──────────────────────────────────────────────────────────┐
-│  JIA_N0W.EXE                                      [  ]  X │
-├──────────────────────────────────────────────────────────┤
-│  STATUS      :: ONLINE                                   │
-│  CLASS       :: AMATEUR DEVELOPER                        │
-│  NODE        :: CHROMARED NETWORK                        │
-│  BUILD       :: HUMAN  +  CODE                           │
-└──────────────────────────────────────────────────────────┘
+╔══════════════════════════════════════════════════════════╗
+║  JIA_N0W.EXE                          STATUS:  [ ONLINE ] ║
+╠══════════════════════════════════════════════════════════╣
+║  NODE       CHROMARED NETWORK                            ║
+║  CLASS      AMATEUR DEVELOPER                            ║
+║  LEVEL      INTERMEDIATE                                 ║
+║  BUILD      HUMAN + CODE                                 ║
+╚══════════════════════════════════════════════════════════╝
 ```
 
-[![Profile Views](https://komarev.com/ghpvc/?username=JiaN0w&color=ff2bd6&style=for-the-badge&label=PROFILE_VISITS)](https://github.com/JiaN0w)
-[![GitHub followers](https://img.shields.io/github/followers/JiaN0w?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=00f0ff)](https://github.com/JiaN0w?tab=followers)
+[![PROFILE_VIEWS](https://komarev.com/ghpvc/?username=JiaN0w&color=37ff14&style=flat-square&label=PROFILE_VISITS)](https://github.com/JiaN0w)
+[![FOLLOWERS](https://img.shields.io/github/followers/JiaN0w?style=flat-square&logo=github&logoColor=37ff14&label=FOLLOWERS&color=000000)](https://github.com/JiaN0w?tab=followers)
 
-**`INITIALIZING PERSONAL_OS...`**
-
-</div>
+```text
+> boot personal_os --quiet
+> loading identity modules ........ [OK]
+> establishing chromared uplink ... [OK]
+```
 
 ---
 
-## `[01] // IDENTITY.DAT`
+## `[01] // OPERATOR.DAT`
 
 ```javascript
 const JiaN0w = {
-  status:      "High School Student [EDUCATION MODE]",
-  role:        "Amateur Developer",
-  level:       "Intermediate",
-  teams:       ["Chromared"],
-  currentProjects: ["BookFind", "Klassout", "Chromared Website"],
-  focus:       ["Backend Development", "Web Development", "Software Engineering"],
-  hobbies:     ["Coding", "Learning New Tech", "Building Web Apps"],
-  askMeAbout:  ["PHP", "Python", "Flask", "Django", "Web Dev"]
+  status:           "High School Student [EDUCATION MODE]",
+  role:             "Amateur Developer",
+  level:            "Intermediate",
+  teams:            ["Chromared"],
+  currentProjects:  ["BookFind", "Klassout", "Chromared Website"],
+  focus:            ["Backend Development", "Web Development", "Software Engineering"],
+  hobbies:          ["Coding", "Learning New Tech", "Building Web Apps"],
+  askMeAbout:       ["PHP", "Python", "Flask", "Django", "Web Dev"]
 };
 ```
 
-> **SYSTEM NOTE:** I like to understand how things work, then rebuild them cleaner, faster, and with fewer bugs.
+> `SYS_NOTE:` I like to understand how things work, then rebuild them cleaner, faster, and with fewer bugs.
 
 ---
 
-## `[02] // LANGUAGE MATRIX`
+## `[02] // LANGUAGE_MATRIX`
 
-| KEYBOARD NODE | ACCESS LEVEL |
-|:-------------:|:------------:|
-| 🇫🇷 **French** | `NATIVE // FULL ACCESS` |
-| 🇬🇧 **English** | `B1+ // OPERATIONAL` |
-| 🇪🇸 **Spanish** | `A2+ // LEARNING` |
-
----
-
-## `[03] // INSTALLED SOFTWARE`
-
-### > BACKEND_CORE
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-### > FRONTEND_INTERFACE
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### > LOW_LEVEL_MODULE
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### > DATABASE_DRIVE
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
-
-### > SYSTEM_TOOLS
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![GCC](https://img.shields.io/badge/GCC-FFDD44?style=for-the-badge&logo=gnu&logoColor=black)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+```text
+┌──────────────┬─────────────────────────┬──────────────┐
+│ CHANNEL      │ LANGUAGE                │ ACCESS       │
+├──────────────┼─────────────────────────┼──────────────┤
+│ FR-01        │ 🇫🇷  French             │ NATIVE       │
+│ GB-02        │ 🇬🇧  English            │ B1+          │
+│ ES-03        │ 🇪🇸  Spanish            │ A2+          │
+└──────────────┴─────────────────────────┴──────────────┘
+```
 
 ---
 
-## `[04] // ACTIVE TASKS`
+## `[03] // INSTALLED_SOFTWARE`
 
-- `[WEB]` **Development:** backend systems with PHP/Symfony, plus Vue.js interfaces when the mission requires it
-- `[SYS]` **Software Engineering:** occasional C and C++ experiments
-- `[DATA]` **Database Operations:** growing SQL and data-management skills
-- `[UPGRADE]` **Current Quest:** expand full-stack development knowledge
+```text
+[ BACKEND_CORE ]
+PHP  //  SYMFONY  //  FLASK  //  DJANGO
+
+[ FRONTEND_INTERFACE ]
+JAVASCRIPT  //  VUE.JS  //  HTML5  //  CSS3  //  TAILWINDCSS
+
+[ LOW_LEVEL_MODULE ]
+C  //  C++
+
+[ DATABASE_DRIVE ]
+MYSQL  //  MARIADB  //  PHPMYADMIN
+
+[ SYSTEM_TOOLS ]
+GIT  //  GITHUB  //  GITLAB  //  VS CODE  //  JETBRAINS
+VISUAL STUDIO  //  GCC  //  CMAKE  //  DOCKER
+```
+
+![STACK](https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/Django-000000?style=flat-square&logo=django&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/Vue.js-000000?style=flat-square&logo=vuedotjs&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=37ff14)
+![STACK](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=37ff14)
 
 ---
 
-## `[05] // FEATURED PROJECTS`
+## `[04] // ACTIVE_TASKS`
 
-| PROJECT.EXE | ORIGIN | FUNCTION | LOADOUT | LINK |
-|:------------|:-------|:---------|:--------|:-----|
-| **BookFind** | [Chromared](https://github.com/Chromared) | Book discovery platform | `PHP` `MySQL` | [OPEN](https://github.com/Chromared/BookFind) |
-| **Chromared Website** | [Chromared](https://github.com/Chromared) | Official team network | `WEB` | [OPEN](https://github.com/Chromared) |
+```text
+[WEB]      Backend systems with PHP/Symfony
+           Vue.js interfaces when the mission requires it
+[SYS]      Occasional C and C++ experiments
+[DATA]     Growing SQL and database-management skills
+[UPGRADE]  Expanding full-stack development knowledge
+```
+
+---
+
+## `[05] // FEATURED_PROJECTS`
+
+```text
+┌─────────────────────┬────────────┬────────────────────────────────┐
+│ PROJECT.EXE         │ ORIGIN     │ FUNCTION                       │
+├─────────────────────┼────────────┼────────────────────────────────┤
+│ BookFind            │ Chromared  │ PHP + MySQL discovery platform │
+│ Chromared Website   │ Chromared  │ Official team network          │
+└─────────────────────┴────────────┴────────────────────────────────┘
+```
+
+- [OPEN :: BOOKFIND](https://github.com/Chromared/BookFind) `PHP` `MySQL`
+- [OPEN :: CHROMARED NETWORK](https://github.com/Chromared) `WEB`
 
 <details>
-<summary><b>[ CLASSIFIED ] // Klick to inspect team data</b></summary>
+<summary><b>[+] OPEN TEAM DIRECTORY</b></summary>
 
-### CHROMARED // ALLIED NETWORK
+```text
+CHROMARED // ALLIED NETWORK
+MEMBER STATUS: VERIFIED
+```
 
-[![Chromared](https://img.shields.io/badge/TEAM-Chromared-ff2bd6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chromared)
-
-**Proud member of the Chromared development team.**
+[![Chromared](https://img.shields.io/badge/TEAM-CHROMARED-000000?style=flat-square&logo=github&logoColor=37ff14)](https://github.com/Chromared)
 
 </details>
 
 ---
 
-## `[06] // TRANSMISSION CHANNELS`
+## `[06] // TRANSMISSION_CHANNELS`
 
-<div align="center">
-
-[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/JiaN0w)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JiaN0w)
-
-</div>
+[![GitLab](https://img.shields.io/badge/GITLAB-000000?style=flat-square&logo=gitlab&logoColor=37ff14)](https://gitlab.com/JiaN0w)
+[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=37ff14)](https://github.com/JiaN0w)
 
 ---
 
-## `[07] // ACTIVITY TELEMETRY`
+## `[07] // ACTIVITY_TELEMETRY`
 
-<div align="center">
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JiaN0w&theme=react-dark&bg_color=000000&color=00f0ff&line=ff2bd6&point=ffffff&area=true&hide_border=true)](https://github.com/JiaN0w)
-
-</div>
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JiaN0w&theme=react-dark&bg_color=000000&color=37ff14&line=37ff14&point=adff2f&area=true&hide_border=true)](https://github.com/JiaN0w)
 
 ```text
-┌──────────────────────────────────────────────────────────┐
-│  SIGNAL READY // CONNECTION OPEN                         │
-│  > Always learning. Always building. Always evolving.    │
-└──────────────────────────────────────────────────────────┘
+╔══════════════════════════════════════════════════════════╗
+║  SIGNAL READY // CONNECTION OPEN                         ║
+║  > Always learning. Always building. Always evolving.    ║
+╚══════════════════════════════════════════════════════════╝
 ```
