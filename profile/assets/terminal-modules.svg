@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="JiaN0w system modules">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#37ff14" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="240" rx="14" fill="#050805" stroke="#37ff14" stroke-width="2"/>
+  <rect x="20" y="20" width="1160" height="200" rx="8" fill="url(#grid)" stroke="#37ff14" stroke-opacity=".35"/>
+  <g font-family="Courier New, monospace">
+    <text x="44" y="58" fill="#37ff14" font-size="16" font-weight="700">// INSTALLED MODULES</text>
+    <g fill="#080f08" stroke="#37ff14" stroke-width="1.5">
+      <rect x="44" y="78" width="210" height="42" rx="3"/><rect x="268" y="78" width="210" height="42" rx="3"/><rect x="492" y="78" width="210" height="42" rx="3"/><rect x="716" y="78" width="210" height="42" rx="3"/><rect x="940" y="78" width="216" height="42" rx="3"/>
+      <rect x="44" y="134" width="210" height="42" rx="3"/><rect x="268" y="134" width="210" height="42" rx="3"/><rect x="492" y="134" width="210" height="42" rx="3"/><rect x="716" y="134" width="210" height="42" rx="3"/><rect x="940" y="134" width="216" height="42" rx="3"/>
+    </g>
+    <g fill="#37ff14" font-size="15" font-weight="700" text-anchor="middle">
+      <text x="149" y="105">PHP</text><text x="373" y="105">SYMFONY</text><text x="597" y="105">FLASK</text><text x="821" y="105">DJANGO</text><text x="1048" y="105">JAVASCRIPT</text>
+      <text x="149" y="161">VUE.JS</text><text x="373" y="161">MYSQL</text><text x="597" y="161">C / C++</text><text x="821" y="161">GIT</text><text x="1048" y="161">DOCKER</text>
+    </g>
+  </g>
+</svg>
