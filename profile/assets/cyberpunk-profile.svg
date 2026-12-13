@@ -91,23 +91,20 @@
   <text x="130" y="972" class="mono black" font-size="12" text-anchor="middle">MODULES.EXE</text>
 
   <text x="258" y="858" class="mono cyan" font-size="14">&gt; CD /MODULES/CORE/</text>
-  <g class="mono title" font-size="17" text-anchor="start">
-    <text x="270" y="910" fill="#38e8ff">&gt; PYTHON</text>
-    <text x="496" y="910" fill="#38e8ff">&gt; PHP</text>
-    <text x="722" y="910" fill="#38e8ff">&gt; FLASK</text>
-    <text x="948" y="910" fill="#38e8ff">&gt; DJANGO</text>
-    <path d="M258 928H1142" stroke="#38e8ff" stroke-opacity=".35" class="pixel"/>
+  <g class="mono">
+    <rect x="258" y="888" width="4" height="28" fill="#38e8ff" class="pixel"/>
+    <text x="278" y="910" class="title cyan" font-size="14">&gt; 01 / CORE</text>
+    <text x="470" y="910" class="white" font-size="16">PYTHON  //  PHP  //  FLASK  //  DJANGO</text>
+    <path d="M258 936H1142" stroke="#38e8ff" stroke-opacity=".3" class="pixel"/>
 
-    <text x="270" y="968" fill="#ff25c8">&gt; JAVASCRIPT</text>
-    <text x="496" y="968" fill="#ff25c8">&gt; BOOTSTRAP</text>
-    <text x="722" y="968" fill="#ff25c8">&gt; HTML5 / CSS3</text>
-    <text x="948" y="968" fill="#ff25c8">&gt; TAILWIND</text>
-    <path d="M258 986H1142" stroke="#ff25c8" stroke-opacity=".35" class="pixel"/>
+    <rect x="258" y="946" width="4" height="28" fill="#ff25c8" class="pixel"/>
+    <text x="278" y="968" class="title pink" font-size="14">&gt; 02 / WEB</text>
+    <text x="470" y="968" class="white" font-size="16">JAVASCRIPT  //  BOOTSTRAP  //  HTML5 / CSS3  //  TAILWIND</text>
+    <path d="M258 994H1142" stroke="#ff25c8" stroke-opacity=".3" class="pixel"/>
 
-    <text x="270" y="1026" fill="#ffe600">&gt; C / C++</text>
-    <text x="496" y="1026" fill="#ffe600">&gt; MYSQL</text>
-    <text x="722" y="1026" fill="#ffe600">&gt; MARIADB</text>
-    <text x="948" y="1026" fill="#ffe600">&gt; PHPMYADMIN</text>
+    <rect x="258" y="1004" width="4" height="28" fill="#ffe600" class="pixel"/>
+    <text x="278" y="1026" class="title yellow" font-size="14">&gt; 03 / SYSTEMS + DATA</text>
+    <text x="470" y="1026" class="white" font-size="16">C / C++  //  MYSQL  //  MARIADB  //  PHPMYADMIN</text>
   </g>
   <text x="258" y="1078" class="mono muted" font-size="13">TOOLS: GIT // GITHUB // GITLAB // VS CODE // JETBRAINS // VISUAL STUDIO // GCC // CMAKE // DOCKER</text>
 
