@@ -103,7 +103,7 @@
     <path d="M258 994H1142" stroke="#ff25c8" stroke-opacity=".3" class="pixel"/>
 
     <rect x="258" y="1004" width="4" height="28" fill="#ffe600" class="pixel"/>
-    <text x="278" y="1026" class="title yellow" font-size="14">&gt; 03 / SYSTEMS + DATA</text>
+    <text x="278" y="1026" class="title yellow" font-size="14">&gt; 03 / WEB AND BDD</text>
     <text x="470" y="1026" class="white" font-size="16">HTML / CSS  //  MYSQL  //  MARIADB  //  PHPMYADMIN</text>
   </g>
   <text x="258" y="1078" class="mono muted" font-size="13">TOOLS: GIT // GITHUB // GITLAB // VS CODE // JETBRAINS // VISUAL STUDIO // GCC // CMAKE // DOCKER</text>
