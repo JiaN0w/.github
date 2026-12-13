@@ -91,21 +91,23 @@
   <text x="130" y="972" class="mono black" font-size="12" text-anchor="middle">MODULES.EXE</text>
 
   <text x="258" y="858" class="mono cyan" font-size="14">&gt; CD /MODULES/CORE/</text>
-  <g class="mono title">
-    <rect x="258" y="878" width="160" height="44" fill="#09070b" stroke="#38e8ff" class="pixel"/><text x="338" y="906" fill="#38e8ff" font-size="15" text-anchor="middle">PYTHON</text>
-    <rect x="432" y="878" width="160" height="44" fill="#09070b" stroke="#38e8ff" class="pixel"/><text x="512" y="906" fill="#38e8ff" font-size="15" text-anchor="middle">PHP</text>
-    <rect x="606" y="878" width="160" height="44" fill="#09070b" stroke="#38e8ff" class="pixel"/><text x="686" y="906" fill="#38e8ff" font-size="15" text-anchor="middle">FLASK</text>
-    <rect x="780" y="878" width="160" height="44" fill="#09070b" stroke="#38e8ff" class="pixel"/><text x="860" y="906" fill="#38e8ff" font-size="15" text-anchor="middle">DJANGO</text>
+  <g class="mono title" font-size="17" text-anchor="middle">
+    <text x="370" y="910" fill="#38e8ff">&gt; PYTHON</text>
+    <text x="596" y="910" fill="#38e8ff">&gt; PHP</text>
+    <text x="822" y="910" fill="#38e8ff">&gt; FLASK</text>
+    <text x="1048" y="910" fill="#38e8ff">&gt; DJANGO</text>
+    <path d="M258 928H1142" stroke="#38e8ff" stroke-opacity=".35" class="pixel"/>
 
-    <rect x="258" y="936" width="160" height="44" fill="#09070b" stroke="#ff25c8" class="pixel"/><text x="338" y="964" fill="#ff25c8" font-size="15" text-anchor="middle">JAVASCRIPT</text>
-    <rect x="432" y="936" width="160" height="44" fill="#09070b" stroke="#ff25c8" class="pixel"/><text x="512" y="964" fill="#ff25c8" font-size="15" text-anchor="middle">BOOTSTRAP</text>
-    <rect x="606" y="936" width="160" height="44" fill="#09070b" stroke="#ff25c8" class="pixel"/><text x="686" y="964" fill="#ff25c8" font-size="15" text-anchor="middle">HTML5 / CSS3</text>
-    <rect x="780" y="936" width="160" height="44" fill="#09070b" stroke="#ff25c8" class="pixel"/><text x="860" y="964" fill="#ff25c8" font-size="15" text-anchor="middle">TAILWIND</text>
+    <text x="370" y="968" fill="#ff25c8">&gt; JAVASCRIPT</text>
+    <text x="596" y="968" fill="#ff25c8">&gt; BOOTSTRAP</text>
+    <text x="822" y="968" fill="#ff25c8">&gt; HTML5 / CSS3</text>
+    <text x="1048" y="968" fill="#ff25c8">&gt; TAILWIND</text>
+    <path d="M258 986H1142" stroke="#ff25c8" stroke-opacity=".35" class="pixel"/>
 
-    <rect x="258" y="994" width="160" height="44" fill="#09070b" stroke="#ffe600" class="pixel"/><text x="338" y="1022" fill="#ffe600" font-size="15" text-anchor="middle">C / C++</text>
-    <rect x="432" y="994" width="160" height="44" fill="#09070b" stroke="#ffe600" class="pixel"/><text x="512" y="1022" fill="#ffe600" font-size="15" text-anchor="middle">MYSQL</text>
-    <rect x="606" y="994" width="160" height="44" fill="#09070b" stroke="#ffe600" class="pixel"/><text x="686" y="1022" fill="#ffe600" font-size="15" text-anchor="middle">MARIADB</text>
-    <rect x="780" y="994" width="160" height="44" fill="#09070b" stroke="#ffe600" class="pixel"/><text x="860" y="1022" fill="#ffe600" font-size="15" text-anchor="middle">PHPMYADMIN</text>
+    <text x="370" y="1026" fill="#ffe600">&gt; C / C++</text>
+    <text x="596" y="1026" fill="#ffe600">&gt; MYSQL</text>
+    <text x="822" y="1026" fill="#ffe600">&gt; MARIADB</text>
+    <text x="1048" y="1026" fill="#ffe600">&gt; PHPMYADMIN</text>
   </g>
   <text x="258" y="1078" class="mono muted" font-size="13">TOOLS: GIT // GITHUB // GITLAB // VS CODE // JETBRAINS // VISUAL STUDIO // GCC // CMAKE // DOCKER</text>
 
